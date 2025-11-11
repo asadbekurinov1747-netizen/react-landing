@@ -1,0 +1,20 @@
+{
+  "navbar": {
+    "comfort": "Comfort Cars",
+    "sport": "Sport Cars",
+    "docs": "Docs",
+    "contacts": "Contacts",
+    "login": "Log In"
+  },
+  "footer": {
+    "rights": "© 2025 715 RENT CAR. All rights reserved."
+  },
+  "product": {
+    "rent": "Rent Now",
+    "noDesc": "No description provided"
+  },
+  "docs": {
+    "title1": "Explore Our Premium Collection",
+    "title2": "Luxury & Comfort Cars"
+  }
+}

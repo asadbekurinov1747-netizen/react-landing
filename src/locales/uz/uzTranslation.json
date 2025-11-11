@@ -1,0 +1,20 @@
+{
+  "navbar": {
+    "comfort": "Komfort mashinalar",
+    "sport": "Sport mashinalar",
+    "docs": "Hujjatlar",
+    "contacts": "Aloqa",
+    "login": "Kirish"
+  },
+  "footer": {
+    "rights": "© 2025 715 RENT CAR. Barcha huquqlar himoyalangan."
+  },
+  "product": {
+    "rent": "Ijaraga olish",
+    "noDesc": "Tavsif mavjud emas"
+  },
+  "docs": {
+    "title1": "Bizning Premium kolleksiyani kashf eting",
+    "title2": "Hasam va qulay mashinalar"
+  }
+}
